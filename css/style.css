@@ -1,0 +1,11 @@
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+.vote-up:hover, .vote-down:hover {
+  background-color: #ffd54f;
+}
+
+.navbar-brand {
+  font-size: 1.3rem;
+}
